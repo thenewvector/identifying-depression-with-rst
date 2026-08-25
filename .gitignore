@@ -11,13 +11,14 @@ venv/
 .ipynb_checkpoints/
 .jupyter/
 
-# Data / outputs
-data
+# Data / outputs / WIP
+/data
+/references
+/scratch
+
 extras/
 temp/
 misc/
-references/
-scratch/
 *.log
 *.tmp
 
