@@ -1,10 +1,17 @@
 # Identifying Depression in Essays via RST Features
 
-> **🚧 Project Status: Active Refactoring (August 2026)**
-> This repository is currently undergoing a refactor to upgrade the pipeline. 
+> **Project Code Status: Refactoring paused (December 2026) -- working on the research part of the project**
+>
 > 
-> * **Current State:** The preprocessing (`01_preprocessing_documents.ipynb`), parsing modules (`02_parsing_with_rst.ipynb`, `src/discourse/rst.py`) and statistical analyses (`03_analyzing_stats.ipynb`, `src/analysis/statistics.py`) have been updated to the new standard.
+> * **Current State:** The preprocessing (`01_preprocessing_documents.ipynb`), parsing modules (`02_parsing_with_rst.ipynb`, `src/discourse/rst.py`) and statistical analyses (`03_analyzing_stats.ipynb`, `src/analysis/statistics.py`) have been updated to the new standard and the new research pipeline.
+>
 > * **Legacy State:** The ML modeling (`04_`) notebooks still contain legacy code from the previous iteration (late 2025). The pipeline cannot currently be run end-to-end until these notebooks are updated.
+
+**Project Research Status: Working on the qualitative analysis of the causal relation family (December 2026)**
+>
+> * A similar report on the Solutionhood relation family was posted previously.
+>
+> * A comprehensive description of the methods used in such qualitative exploration is available in the [methods](./methods/) directory.
 
 ## Project Overview
 
@@ -91,6 +98,7 @@ Preliminary results (achieved using the legacy version of the pipeline) indicate
 * "Engineered features" have been incorporated in the pipeline, so they can be analyzed simultaneously with all the other features at the stage of statistical analysis (`03_analyzing_stats.ipynb`). Updated reports that include these features into stat analysis have been added to [the reports folder](./reports).
 * A detailed quantitative and qualitative analysis of question–response organization is available in the
 [preliminary Solutionhood/topic report](./reports/preliminary-report-solutionhood-topic-depr-rst.md).
+* The methods behind the qualitative analysis are described [here](./methods/exploratory-cross-model-analysis-depr-rst.md).
 
 ### Next Steps
 
